@@ -6,6 +6,7 @@ dataset: http://51.38.36.133/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/dsa-reports-declarations
 versions: https://github.com/OpenTermsArchive/dsa-reports-versions
 snapshots: https://github.com/OpenTermsArchive/dsa-reports-snapshots
+trackingResults: https://github.com/OpenTermsArchive/dsa-reports-tracking-results
 languages:
   - en
 jurisdictions:
