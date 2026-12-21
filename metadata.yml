@@ -2,10 +2,11 @@ id: dsa-reports
 name: DSA Systemic Risks Reports
 tagline: Systemic risks reports mandated by the Digital Services Act
 description: The European [Digital Services Act article 34](https://eur-lex.europa.eu/eli/reg/2022/2065/oj/eng#art_34) mandates very large online platforms and search engines (VLOPSEs) to publish systemic risk assessments “at least once every year”. [Open Terms Archive](https://opentermsarchive.org/) makes these reports available independently from platforms hosting, and tracks any changes applied to the reports after they are published. This effort ensures the long term preservation of these documents to support research and guarantee platform accountability. This collection was created as a collaboration between [Open Terms Archive](https://opentermsarchive.org/) and [CheckFirst](https://checkfirst.network) as part of the [Hack the DSA](https://regulation-tech.cnam.fr/hack-the-dsa/) hackathon hosted by the CNAM’s _Chaire sur la Modération des Contenus_ in October 2025.
-dataset: https://github.com/OpenTermsArchive/dsa-reports-versions/releases
+dataset: http://51.38.36.133/collection-api/v1/dataset/latest/download
 declarations: https://github.com/OpenTermsArchive/dsa-reports-declarations
 versions: https://github.com/OpenTermsArchive/dsa-reports-versions
 snapshots: https://github.com/OpenTermsArchive/dsa-reports-snapshots
+trackingResults: https://github.com/OpenTermsArchive/dsa-reports-tracking-results
 languages:
   - en
 jurisdictions:
