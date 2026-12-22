@@ -74,5 +74,23 @@
         "username": "admin@opentermsarchive.org"
       }
     }
+  },
+  "@opentermsarchive/dataset-publisher": {
+    "collectionApi": {
+      "url": "http://127.0.0.1:3000/collection-api/v1"
+    },
+    "versionsRepositoryURL": "https://github.com/OpenTermsArchive/dsa-reports-versions",
+    "logger": {
+      "timestampPrefix": false,
+      "sendMailOnError": {
+        "to": "admin@opentermsarchive.org",
+        "from": "noreply@opentermsarchive.org"
+      },
+      "smtp": {
+        "host": "smtp-relay.brevo.com",
+        "port": 587,
+        "username": "admin@opentermsarchive.org"
+      }
+    }
   }
 }
